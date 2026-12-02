@@ -1,0 +1,66 @@
+    <form class="form onb" action="{{form_endpoint}}" method="post" data-form novalidate>
+      <div class="onb-top"><p class="onb-count" data-onb-count aria-live="polite"></p><div class="onb-bar" data-onb-bar aria-hidden="true"></div></div>
+{{?titulo}}      <div class="onb-intro">
+        <h2 id="talk-t" class="h-md">{{titulo}}</h2>
+        <p>{{texto}}</p>
+      </div>
+{{/titulo}}
+      <fieldset class="onb-step">
+        <legend class="onb-q">¿Qué necesitas?</legend>
+        <div class="onb-opts">
+          <label class="opt"><input type="radio" name="servicio" value="propietarios"><span class="opt-ic">{{icon key}}</span><span class="opt-t"><b>Gestionar mi alquiler</b><small>Tu vivienda alquilada, por el 7 % de la renta</small></span><span class="opt-go">{{icon arrow}}{{icon check}}</span></label>
+          <label class="opt"><input type="radio" name="servicio" value="empresas"><span class="opt-ic">{{icon building}}</span><span class="opt-t"><b>Mantenimiento para mi empresa</b><small>Oficinas, locales, edificios y comunidades</small></span><span class="opt-go">{{icon arrow}}{{icon check}}</span></label>
+          <label class="opt"><input type="radio" name="servicio" value="reformas"><span class="opt-ic">{{icon hammer}}</span><span class="opt-t"><b>Una reforma</b><small>Vivienda, local u oficina y zonas comunes</small></span><span class="opt-go">{{icon arrow}}{{icon check}}</span></label>
+          <label class="opt"><input type="radio" name="servicio" value="inquilinos"><span class="opt-ic">{{icon search}}</span><span class="opt-t"><b>Encontrar inquilino</b><small>Preparamos, enseñamos y seleccionamos</small></span><span class="opt-go">{{icon arrow}}{{icon check}}</span></label>
+          <label class="opt"><input type="radio" name="servicio" value="otro"><span class="opt-ic">{{icon chat}}</span><span class="opt-t"><b>Es otra cosa</b><small>Cuéntanoslo y te orientamos</small></span><span class="opt-go">{{icon arrow}}{{icon check}}</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="onb-step" data-optional-step>
+        <legend class="onb-q" data-onb-q2>Cuéntanos del inmueble</legend>
+        <div class="f-row f-2" data-when="propietarios inquilinos">
+          <label class="f"><span>Zona del inmueble</span><input name="zona" placeholder="Barrio o calle"></label>
+          <label class="f"><span>Renta mensual aproximada</span><input name="renta" inputmode="numeric" placeholder="1.200 €"></label>
+        </div>
+        <div class="f-row f-2" data-when="empresas">
+          <label class="f"><span>Empresa</span><input name="empresa" autocomplete="organization" placeholder="Nombre de la empresa"></label>
+          <label class="f f-select"><span>Tipo de inmueble</span>
+            <select name="tipo_empresa"><option value="" selected disabled>Elige una opción</option><option>Oficinas</option><option>Local comercial</option><option>Edificio o comunidad</option><option>Nave o almacén</option><option>Otro</option></select>
+          </label>
+        </div>
+        <div class="f-row f-2" data-when="reformas">
+          <label class="f f-select"><span>Tipo de reforma</span>
+            <select name="tipo_reforma"><option value="" selected disabled>Elige una opción</option><option>Vivienda</option><option>Local u oficina</option><option>Zonas comunes de una comunidad</option></select>
+          </label>
+          <label class="f"><span>Metros aproximados</span><input name="metros" inputmode="numeric" placeholder="80 m²"></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="onb-step">
+        <legend class="onb-q">¿Cómo te contactamos?</legend>
+        <div class="f-row">
+          <label class="f"><span>Nombre *</span><input name="nombre" autocomplete="name" required placeholder="Tu nombre"></label>
+        </div>
+        <div class="f-row f-2">
+          <label class="f"><span>Teléfono *</span><input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required placeholder="600 000 000"></label>
+          <label class="f"><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="tu@email.com"></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="onb-step">
+        <legend class="onb-q">¿Algo más que debamos saber?</legend>
+        <div class="f-row">
+          <label class="f"><span>Cuéntanos un poco más (opcional)</span><textarea name="mensaje" rows="3" placeholder="Qué necesitas y para cuándo"></textarea></label>
+        </div>
+        <label class="hp" aria-hidden="true">No rellenar<input name="web" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" name="privacidad" required><span>He leído y acepto la <a href="/privacidad/">política de privacidad</a>. Usamos tus datos solo para responder a esta solicitud.</span></label>
+      </fieldset>
+
+      <p class="form-msg" role="status" aria-live="polite" data-msg></p>
+      <div class="onb-nav">
+        <button class="btn btn-line onb-back" type="button" data-prev>{{icon arrow}}Atrás</button>
+        <button class="btn btn-dark" type="button" data-next>Continuar{{icon arrow}}</button>
+        <button class="btn btn-dark" type="submit" data-submit>Enviar solicitud{{icon arrow}}</button>
+      </div>
+      <p class="onb-alt"><a class="form-alt" href="https://wa.me/{{whatsapp}}" target="_blank" rel="noopener" data-track="whatsapp">Escríbenos por WhatsApp</a> o llámanos al <a href="tel:{{phone_href}}" data-track="llamada">{{phone_display}}</a></p>
+    </form>

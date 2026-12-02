@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="theme-color" content="#F4F2EE">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="SN Solutions">
+<meta property="og:title" content="{{display_title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=46">
+<script>try{if(!sessionStorage.snv){document.documentElement.classList.add("first-visit");sessionStorage.snv=1}}catch(e){}</script>
+{{jsonld}}
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="head" data-head>
+  <a class="brand" href="/" aria-label="SN Solutions, ir al inicio"><span class="logo" aria-hidden="true"></span></a>
+  <div class="head-r">
+    <a class="btn btn-light btn-sm head-cta" href="/contacto/" data-lead data-track="cta_cabecera">Pide presupuesto</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger><span></span><span></span><span class="sr">Menú</span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <div class="menu-in">
+    <nav class="menu-nav" aria-label="Principal">
+      <a href="/gestion-alquileres-madrid/"{{cur_propietarios}}><span>Gestión de alquileres</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span><small>Para propietarios</small></a>
+      <a href="/facility-management-madrid/"{{cur_empresas}}><span>Mantenimiento de inmuebles</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span><small>Para empresas</small></a>
+      <a href="/reformas-madrid/"{{cur_reformas}}><span>Gestión de reformas</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span><small>Viviendas, locales y comunidades</small></a>
+      <a href="/busqueda-inquilinos-madrid/"{{cur_inquilinos}}><span>Búsqueda de inquilino</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span><small>Selección con criterio</small></a>
+      <a href="/sobre-nosotros/"{{cur_nosotros}}><span>Sobre nosotros</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span></a>
+      <a href="/contacto/"{{cur_contacto}}><span>Contacto</span><span class="mn-ar" aria-hidden="true">{{icon arrow}}</span></a>
+    </nav>
+    <div class="menu-side">
+      <a class="menu-tel" href="tel:{{phone_href}}" data-track="llamada">{{icon phone}}{{phone_display}}</a>
+      <a href="https://wa.me/{{whatsapp}}?text={{wa_text}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon whatsapp}}WhatsApp</a>
+      <a href="mailto:{{email}}" data-track="email">{{icon mail}}{{email}}</a>
+      <p>{{street}}<br>{{postal_code}} {{city}}</p>
+    </div>
+  </div>
+</div>
+
+<main id="contenido">
+{{content}}
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="logo" aria-hidden="true"></span>
+      <p>Gestión de alquileres y mantenimiento de inmuebles en Madrid. Gestionamos espacios, cuidamos activos y aportamos soluciones.</p>
+    </div>
+    <nav class="foot-col" aria-label="Servicios">
+      <a href="/gestion-alquileres-madrid/">Gestión de alquileres</a>
+      <a href="/facility-management-madrid/">Mantenimiento de inmuebles</a>
+      <a href="/reformas-madrid/">Gestión de reformas</a>
+      <a href="/busqueda-inquilinos-madrid/">Búsqueda de inquilino</a>
+    </nav>
+    <nav class="foot-col" aria-label="Empresa">
+      <a href="/sobre-nosotros/">Sobre nosotros</a>
+      <a href="/contacto/">Contacto</a>
+      <a href="{{linkedin}}" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="{{instagram}}" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <address class="foot-col">
+      <a href="tel:{{phone_href}}" data-track="llamada">{{phone_display}}</a>
+      <a href="mailto:{{email}}" data-track="email">{{email}}</a>
+      <span class="foot-street">{{street}}</span>
+      <span>{{postal_code}} {{city}} · {{district}}</span>
+    </address>
+  </div>
+  <div class="wrap foot-bar">
+    <span>© {{year}} {{legal_name}}</span>
+    <span class="foot-legal"><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></span>
+  </div>
+</footer>
+
+<nav class="pill" aria-label="Accesos rápidos" data-pill>
+  <a class="pill-logo" href="/" aria-label="SN Solutions, inicio"><span class="logo" aria-hidden="true"></span></a>
+  <div class="pill-links">
+    <span class="pill-lens" aria-hidden="true"></span>
+    <a href="/gestion-alquileres-madrid/"{{cur_propietarios}}>Propietarios</a>
+    <a href="/facility-management-madrid/"{{cur_empresas}}>Empresas</a>
+    <a href="/reformas-madrid/"{{cur_reformas}}>Reformas</a>
+    <a href="/busqueda-inquilinos-madrid/"{{cur_inquilinos}}>Inquilinos</a>
+    <a href="/sobre-nosotros/"{{cur_nosotros}}>Nosotros</a>
+  </div>
+  <a class="pill-cta" href="/contacto/" data-lead data-track="cta_pastilla">Presupuesto</a>
+</nav>
+<a class="wa-float" href="https://wa.me/{{whatsapp}}?text={{wa_text}}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-track="whatsapp">{{icon whatsapp}}</a>
+<div class="mbar" data-mbar>
+  <a href="tel:{{phone_href}}" data-track="llamada">{{icon phone}}Llamar</a>
+  <a href="https://wa.me/{{whatsapp}}?text={{wa_text}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon whatsapp}}WhatsApp</a>
+  <a class="mbar-main" href="/contacto/" data-lead data-track="cta_barra_movil">Presupuesto</a>
+</div>
+
+{{> drawer}}
+{{> icons}}
+<script src="/assets/js/app.js?v=24" defer></script>
+</body>
+</html>

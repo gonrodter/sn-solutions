@@ -1,0 +1,18 @@
+{
+  "domain": "https://snsolutions.es",
+  "brand": "SN Solutions",
+  "legal_name": "SAY NOW SOLUTIONS SL",
+  "cif": "B87186177",
+  "email": "info@snsolutions.es",
+  "phone_display": "910 64 51 71",
+  "phone_href": "+34910645171",
+  "whatsapp": "34660433891",
+  "street": "Plaza de la República Dominicana 6, 4.º C",
+  "postal_code": "28016",
+  "city": "Madrid",
+  "district": "Chamartín",
+  "instagram": "https://www.instagram.com/snsolutions.es/",
+  "linkedin": "https://www.linkedin.com/company/saynow-solutions/",
+  "form_endpoint": "/api/lead",
+  "year": "2026"
+}

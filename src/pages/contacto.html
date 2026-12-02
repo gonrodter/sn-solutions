@@ -1,0 +1,32 @@
+<!--meta {
+  "title": "Contacto y presupuesto | SN Solutions Madrid",
+  "description": "Pide presupuesto de gestión de alquileres, mantenimiento para empresas, reformas o búsqueda de inquilino en Madrid. Teléfono, WhatsApp, email y oficina en Chamartín.",
+  "crumb": "Contacto",
+  "nav": "contacto",
+  "priority": "0.7"
+}-->
+
+<section class="ph-hero ph-plain">
+  <div class="ph-in">
+    {{breadcrumbs}}
+    <h1>Hablemos de tu inmueble</h1>
+    <div class="ph-side"><p class="muted">Llámanos, escríbenos por WhatsApp o déjanos tus datos y te contactamos nosotros.</p></div>
+  </div>
+</section>
+
+{{> contacto foto="balcon-madrid" servicio="propietarios" titulo="Pide presupuesto" texto="Elige qué necesitas y te pedimos solo los datos justos para orientarte."}}
+
+<section class="sec bg-bone" aria-labelledby="datos-t">
+  <div class="wrap">
+    <div class="sec-head is-l"><h2 class="h-md" id="datos-t">Teléfono, WhatsApp, email y oficina</h2></div>
+    <div class="contact-opts">
+      <a href="tel:{{phone_href}}" data-track="llamada">{{icon phone}}<small>Teléfono</small><strong>{{phone_display}}</strong></a>
+      <a href="https://wa.me/{{whatsapp}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon whatsapp}}<small>WhatsApp</small><strong>Escríbenos</strong></a>
+      <a href="mailto:{{email}}" data-track="email">{{icon mail}}<small>Email</small><strong>{{email}}</strong></a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Plaza+de+la+Rep%C3%BAblica+Dominicana+6+28016+Madrid" target="_blank" rel="noopener">{{icon pin}}<small>Oficina</small><strong>Pza. República Dominicana 6, 4.º C · Madrid</strong></a>
+    </div>
+    <div class="map">
+      <button class="btn btn-dark" type="button" data-map="https://www.google.com/maps?q=Plaza+de+la+Rep%C3%BAblica+Dominicana+6,+28016+Madrid&output=embed">{{icon pin}}Ver el mapa</button>
+    </div>
+  </div>
+</section>

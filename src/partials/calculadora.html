@@ -1,0 +1,16 @@
+<div class="calc {{clase}}" data-calc="7">
+  <h3>¿Cuánto recibirías cada mes?</h3>
+  <div class="calc-in">
+    <label for="renta-{{id}}">Renta mensual de tu vivienda</label>
+    <span class="calc-val"><input id="renta-{{id}}" type="number" min="0" max="20000" step="50" value="1200" inputmode="numeric"> €</span>
+  </div>
+  <input class="range" type="range" min="400" max="4000" step="50" value="1200" aria-label="Renta mensual">
+  <div class="calc-scale" aria-hidden="true"><span>400 €</span><span>4.000 €</span></div>
+  <div class="calc-out" aria-live="polite">
+    <p class="calc-net"><small>Tú recibes cada mes</small><strong data-net>1.116 €</strong></p>
+    <div class="calc-bar" aria-hidden="true"><span class="calc-bar-net"></span><span class="calc-bar-fee"></span></div>
+    <p class="calc-fee"><span>Nuestra gestión (7 %)</span><span data-fee>84 €</span></p>
+  </div>
+  <a class="btn btn-dark btn-block" href="/contacto/?servicio=propietarios" data-lead="propietarios" data-track="cta_calculadora">Quiero que gestionéis mi piso{{icon arrow}}</a>
+  <p class="calc-note">Cálculo orientativo. Te confirmamos por escrito las condiciones antes de empezar.</p>
+</div>
