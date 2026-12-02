@@ -3,3 +3,4 @@
 research/
 source-assets/
 __pycache__/
+.env*
