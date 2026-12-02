@@ -103,6 +103,9 @@ Due diligence y venta del inmueble salían en la web antigua, pero no en el diag
 - En móvil:
   - Barra fija con Llamar, WhatsApp y Presupuesto.
   - Menú a pantalla completa.
+  - Hero de portada (`.hx`) y oficios (`.depth`) más cortos: 200svh y 230svh en vez de 250svh y 300svh, para no dejar tanto scroll vacío (2026-12-02).
+  - Enlaces del pie, legales, miga de pan y `.link` con zona táctil de ~40px. En pantallas táctiles (`pointer:coarse`) el control de la calculadora es más alto y el tirador más grande, y no sale el destello gris al tocar.
+  - Los pies de foto de los oficios se quedan en 9px: a 10px «Instalaciones» y «Climatización» se tocan.
 - **Menú de la hamburguesa**:
   - logo y X en azul sobre el crema, también encima de un hero oscuro
   - al abrir, los títulos suben desde su máscara, escalonados

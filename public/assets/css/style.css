@@ -704,6 +704,15 @@ body.pill-dark .pill-cta{background:#fff;color:var(--ink)}
   .calc-bar-net{flex-basis:calc(93% - 3px)}
   .ph{width:19vw}
   .ph figcaption{font-size:9px;margin-top:5px}
+  /* menos scroll muerto en las secciones fijadas: en el móvil se recorren con el pulgar */
+  .hx{height:200vh;height:200svh}
+  .depth{height:230vh;height:230svh}
+  /* zonas táctiles de ~40px sin mover el diseño */
+  .foot-col{gap:0}
+  .foot-col a,.foot-col span{padding-block:9px}
+  .foot-legal a{padding-block:12px;margin-block:-12px}
+  .crumbs a{padding-block:12px;margin-block:-12px}
+  .link{padding-top:12px;margin-top:-12px}
   .proc,.proc-pin{height:auto}
   .proc-pin{position:static}
   .proc-word{font-size:clamp(30px,8.2vw,52px);white-space:normal}
@@ -732,6 +741,14 @@ body.pill-dark .pill-cta{background:#fff;color:var(--ink)}
   .card-name{font-size:34px}
   .calc-net strong{font-size:44px}
   .map{aspect-ratio:4/5}
+}
+
+/* pantallas táctiles */
+@media (pointer:coarse){
+  a,button,label,summary,input,select,textarea{-webkit-tap-highlight-color:transparent}
+  .range{height:44px}
+  .range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-12.5px}
+  .range::-moz-range-thumb{width:20px;height:20px}
 }
 
 /* menos movimiento */
